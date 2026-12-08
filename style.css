@@ -1,0 +1,700 @@
+/* Basic webpage styling */
+/* 1. Basic reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. General webpage styling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100D24;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* 3. Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 8%;
+    background: rgba(16, 13, 36, 0.85);
+}
+
+.logo {
+    color: #B994FF;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #B994FF;
+}
+
+/* 4. Homepage hero section */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 60px 8%;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            #302052,
+            #100D24 55%
+        );
+}
+
+/* 5. Introduction */
+
+.hero-content {
+    max-width: 600px;
+}
+
+.greeting {
+    color: #B994FF;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #B994FF;
+}
+
+.hero-content h2 {
+    color: #B9A0ED;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #C7C1D8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* 6. Buttons */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+
+    border-radius: 30px;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.primary-btn {
+    background: #8550D8;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #B994FF;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* 7. Profile photograph */
+
+.hero-image {
+    width: 320px;
+    height: 320px;
+
+    border-radius: 50%;
+    border: 3px solid #B994FF;
+
+    box-shadow: 0 0 35px #8550D8;
+
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 8. Other sections */
+
+section:not(.hero) {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+section:not(.hero) h2 {
+    color: #B994FF;
+    margin-bottom: 20px;
+}
+
+/* 9. Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #C7C1D8;
+    background: #0B0918;
+}
+
+/* 10. Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 230px;
+    }
+}
+/* About Section */
+.about {
+    padding: 100px 12%;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #15102e,
+        #211442
+    );
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #b68cff;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #d6d0e8;
+}
+/* Skills Section 
+.skills {
+    padding: 100px 8%;
+    text-align: center;
+    background: #100d24;
+}
+
+.skills h2 {
+    font-size: 36px;
+    color: #b68cff;
+    margin-bottom: 45px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill-card {
+    padding: 35px 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(182, 140, 255, 0.3);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.skill-card h3 {
+    color: #c5a3ff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #d6d0e8;
+    line-height: 1.6;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: #b68cff;
+    box-shadow: 0 0 20px rgba(182, 140, 255, 0.2);
+}
+/* Projects Section 
+.projects {
+    padding: 100px 8%;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #15102e,
+        #100d24
+    );
+}
+
+.projects h2 {
+    font-size: 36px;
+    color: #b68cff;
+    margin-bottom: 20px;
+}
+
+.projects-intro {
+    color: #d6d0e8;
+    margin-bottom: 45px;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    padding: 30px 25px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(182, 140, 255, 0.3);
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.project-card h3 {
+    color: #c5a3ff;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #d6d0e8;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-card span {
+    color: #a987ff;
+    font-size: 14px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(182, 140, 255, 0.2);
+}*/
+/* Contact Section */
+.contact {
+    padding: 100px 8%;
+    text-align: center;
+    background: #15102e;
+}
+
+.contact h2 {
+    font-size: 36px;
+    color: #b68cff;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #d6d0e8;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contact-details a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 28px;
+    border: 1px solid #b68cff;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+.contact-details a:hover {
+    background: #8b5cf6;
+    box-shadow: 0 0 15px #8b5cf6;
+    transform: translateY(-5px);
+}
+/* Footer Section */
+.footer {
+    padding: 30px 8%;
+    text-align: center;
+    background: #0b0919;
+    border-top: 1px solid rgba(182, 140, 255, 0.2);
+}
+
+.footer p {
+    color: #d6d0e8;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.footer .copyright {
+    color: #8f83a8;
+    font-size: 12px;
+    margin-top: 20px;
+}
+/* Hero entrance animation */
+.hero-content {
+    animation: slideIn 1.2s ease forwards;
+}
+
+.hero-image {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Text entrance */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Floating photo */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+/* Hero entrance animation */
+.hero-content {
+    animation: slideIn 1.2s ease forwards;
+}
+
+.hero-image {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Text entrance */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Cosmic Universe Background */
+
+body {
+    background: #080619;
+    position: relative;
+    isolation: isolate;
+}
+
+/* Twinkling stars */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, white, transparent),
+        radial-gradient(2px 2px at 70% 60%, #b68cff, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(2px 2px at 90% 20%, #8bbcff, transparent),
+        radial-gradient(1px 1px at 10% 70%, white, transparent);
+
+    background-size: 250px 250px;
+    animation: starsMove 30s linear infinite;
+}
+
+/* Purple and blue nebula glow */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        radial-gradient(
+            circle at 15% 25%,
+            rgba(105, 45, 190, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 65%,
+            rgba(35, 80, 180, 0.22),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(130, 50, 180, 0.15),
+            transparent 40%
+        );
+
+    animation: nebulaGlow 8s ease-in-out infinite alternate;
+}
+
+/* Background movement */
+@keyframes starsMove {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 250px 250px;
+    }
+}
+
+/* Nebula breathing effect */
+@keyframes nebulaGlow {
+    from {
+        opacity: 0.6;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Let the cosmic background show through */
+.hero,
+.about,
+.skills,
+.projects,
+.contact,
+.footer {
+    background: transparent;
+}
+/* Text reveal animation */
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2 {
+    animation: textReveal 1s ease both;
+}
+
+.about p,
+.projects-intro,
+.contact p {
+    animation: textReveal 1.2s ease both;
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+/* Futuristic glass cards */
+
+.skill-card,
+.project-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: rgba(25, 18, 55, 0.55);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(180, 140, 255, 0.3);
+    border-radius: 20px;
+
+    padding: 35px 25px;
+
+    transition: all 0.4s ease;
+}
+
+/* Moving light effect */
+
+.skill-card::before,
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 60%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(190, 150, 255, 0.15),
+        transparent
+    );
+
+    transform: translateX(-150%);
+    transition: transform 0.8s ease;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Keep card content above the light */
+
+.skill-card > *,
+.project-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hover animation */
+
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-12px) scale(1.02);
+
+    border-color: #bd91ff;
+
+    box-shadow:
+        0 0 15px rgba(165, 100, 255, 0.3),
+        0 0 35px rgba(100, 80, 255, 0.15);
+}
+
+.skill-card:hover::before,
+.project-card:hover::before {
+    transform: translateX(180%);
+}
+
+/* Animated card headings */
+
+.skill-card h3,
+.project-card h3 {
+    transition: 0.3s ease;
+}
+
+.skill-card:hover h3,
+.project-card:hover h3 {
+    color: #d7baff;
+    text-shadow: 0 0 12px #a66cff;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .skill-card,
+    .project-card,
+    .skill-card::before,
+    .project-card::before {
+        animation: none;
+        transition: none;
+    }
+}
+/* Quantum Orbital Effect */
+
+.hero-image {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Orbital rings */
+.orbit {
+    position: absolute;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.orbit-one {
+    inset: -15px;
+    border-top-color: #b68cff;
+    border-bottom-color: #6b8cff;
+    animation: rotateOrbit 6s linear infinite;
+}
+
+.orbit-two {
+    inset: -28px;
+    border-left-color: #7d6bff;
+    border-right-color: #c18aff;
+    animation: rotateOrbit 9s linear infinite reverse;
+}
+
+@keyframes rotateOrbit {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
